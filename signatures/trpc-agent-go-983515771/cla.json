@@ -1335,6 +1335,14 @@
       "created_at": "2026-12-02T15:41:06Z",
       "repoId": 983515771,
       "pullRequestNo": 2827
+    },
+    {
+      "name": "nanami7777777",
+      "id": 178757933,
+      "comment_id": 7403460881,
+      "created_at": "2026-12-04T06:27:00Z",
+      "repoId": 983515771,
+      "pullRequestNo": 2848
     }
   ]
 }
